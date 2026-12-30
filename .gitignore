@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# The extracted BBC files (2,225 small text files) can be regenerated from
+# data/raw/bbc/bbc-fulltext.zip by scripts/00_prepare_data.py.
+data/raw/bbc/bbc/
+
+# Local temporary files and credentials must never be committed.
+.env
+*token*
+*password*
+*.pkl

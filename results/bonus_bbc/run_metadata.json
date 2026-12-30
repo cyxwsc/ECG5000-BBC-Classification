@@ -1,0 +1,49 @@
+{
+  "environment": {
+    "timestamp_utc": "2026-12-30T14:27:34+00:00",
+    "python": "3.13.12",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "numpy": "2.4.3",
+    "pandas": "2.3.3",
+    "scikit_learn": "1.8.0",
+    "scipy": "1.16.3",
+    "matplotlib": "3.10.8",
+    "seed": 42,
+    "torch": "2.11.0+cu126",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+  },
+  "protocol": {
+    "split": "hash-grouped stratified 70/15/15: 1558/333/334",
+    "test_used_for_selection": false,
+    "search_metric": "validation macro-F1 of 3-seed ensemble",
+    "final_seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "early_stopping": "validation macro-F1, patience=8, maximum 50 epochs"
+  },
+  "baseline_config": {
+    "embedding_dim": 128,
+    "num_filters": 100,
+    "kernel_sizes": [
+      3,
+      4,
+      5
+    ],
+    "dropout": 0.5,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "label_smoothing": 0.0,
+    "batch_size": 32,
+    "epochs": 50,
+    "patience": 8,
+    "max_len": 512,
+    "max_vocab": 20000,
+    "min_freq": 2
+  }
+}

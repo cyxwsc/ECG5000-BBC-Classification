@@ -1,0 +1,19 @@
+{
+  "model": "SVC",
+  "kernel": "rbf",
+  "pipeline": [
+    "StandardScaler",
+    "PCA",
+    "SVC"
+  ],
+  "pca_components": 20,
+  "input_dim": 140,
+  "effective_dim": 20,
+  "C": 10.0,
+  "gamma": 0.005,
+  "class_weight": null,
+  "cv_f1_macro": 0.6576734455733863,
+  "cv_accuracy": 0.958,
+  "selection": "maximum 5-fold OOF macro-F1 on the 500-sample training subset; test set untouched",
+  "grid_size": 480
+}

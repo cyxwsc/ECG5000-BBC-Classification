@@ -1,0 +1,11 @@
+               precision    recall  f1-score   support
+
+     business     0.9861    0.9221    0.9530        77
+entertainment     1.0000    0.9828    0.9913        58
+     politics     0.9524    0.9677    0.9600        62
+        sport     0.9870    1.0000    0.9935        76
+         tech     0.9077    0.9672    0.9365        61
+
+     accuracy                         0.9671       334
+    macro avg     0.9666    0.9680    0.9669       334
+ weighted avg     0.9681    0.9671    0.9672       334

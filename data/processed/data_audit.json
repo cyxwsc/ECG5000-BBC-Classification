@@ -1,0 +1,167 @@
+{
+  "seed": 42,
+  "ecg5000": {
+    "source": "https://www.cs.ucr.edu/~eamonn/time_series_data_2018/",
+    "mirror": "https://github.com/illinois-ipaml/MachineLearningForPhysics/tree/main/data",
+    "mirror_reason": "Original server was reachable but impractical for a 316 MB archive download.",
+    "license_or_terms": "Public benchmark from the UCR Time Series Archive; cite Dau et al. (2019).",
+    "labels": {
+      "1": "N",
+      "2": "R-on-T PVC",
+      "3": "PVC",
+      "4": "SP/EB",
+      "5": "UB"
+    },
+    "train": {
+      "n": 500,
+      "shape": [
+        500,
+        140
+      ],
+      "classes": {
+        "N": 292,
+        "R-on-T PVC": 177,
+        "PVC": 10,
+        "SP/EB": 19,
+        "UB": 2
+      },
+      "missing_values": 0,
+      "feature_min": -5.797645,
+      "feature_max": 4.058127,
+      "feature_mean": 0.0,
+      "feature_std": 0.99642217
+    },
+    "test": {
+      "n": 4500,
+      "shape": [
+        4500,
+        140
+      ],
+      "classes": {
+        "N": 2627,
+        "R-on-T PVC": 1590,
+        "PVC": 86,
+        "SP/EB": 175,
+        "UB": 22
+      },
+      "missing_values": 0,
+      "feature_min": -7.090374,
+      "feature_max": 7.402103,
+      "feature_mean": -0.0,
+      "feature_std": 0.99642217
+    },
+    "raw_files": [
+      {
+        "path": "data\\raw\\ecg5000\\ECG5000_TRAIN.arff",
+        "sha256": "f2d793c998d853cbef4fed91f44792d680e51ed238cc51e8197a982b6520f4c6"
+      },
+      {
+        "path": "data\\raw\\ecg5000\\ECG5000_TRAIN.txt",
+        "sha256": "60912cab689e0bac66eff0ccc5275e5f5aa391c28bb8c0d2a55eb25230b1f53d"
+      },
+      {
+        "path": "data\\raw\\ecg5000\\ECG5000_TEST.arff",
+        "sha256": "d6084cbb427fbce41d4f7ef7f68f4cadf1cb9964961c67598ef8db1432144fa4"
+      },
+      {
+        "path": "data\\raw\\ecg5000\\ECG5000_TEST.txt",
+        "sha256": "c55d904b88c30f68b5dacad0e3578b9e1bd78b2923c944b11775c49d3e0b49ee"
+      }
+    ],
+    "processed_files": [
+      {
+        "path": "data\\processed\\ecg5000\\ecg5000.npz",
+        "sha256": "f60f100c8e679a6ae72e9c7f644a4ebc776252330b339f515bfd7a0a4bbb86be"
+      }
+    ],
+    "notes": [
+      "The official UCR train/test partition is used without redistribution.",
+      "Inputs are already standardized per series in the released archive; every experiment still fits its scaler on the training subset only.",
+      "0.4% of training samples belong to class UB, which motivates balanced class weights and macro-averaged metrics."
+    ]
+  },
+  "bbc": {
+    "source": "http://mlg.ucd.ie/datasets/bbc.html",
+    "license_or_terms": "Provided for non-commercial research use; article copyright remains with the BBC. Cite Greene and Cunningham (2006).",
+    "labels": [
+      "business",
+      "entertainment",
+      "politics",
+      "sport",
+      "tech"
+    ],
+    "counts": {
+      "business": 510,
+      "entertainment": 386,
+      "politics": 417,
+      "sport": 511,
+      "tech": 401
+    },
+    "split_counts": {
+      "train": {
+        "business": 358,
+        "entertainment": 271,
+        "politics": 292,
+        "sport": 357,
+        "tech": 280
+      },
+      "val": {
+        "business": 75,
+        "entertainment": 57,
+        "politics": 63,
+        "sport": 78,
+        "tech": 60
+      },
+      "test": {
+        "business": 77,
+        "entertainment": 58,
+        "politics": 62,
+        "sport": 76,
+        "tech": 61
+      }
+    },
+    "split_sizes": {
+      "train": 1558,
+      "test": 334,
+      "val": 333
+    },
+    "duplicate_articles": 98,
+    "duplicate_groups": 98,
+    "duplicate_note": "98 pairs of byte-identical (after decoding and stripping) articles exist inside the original archive; whole hash groups were kept in one split.",
+    "word_count": {
+      "min": 89,
+      "median": 332.0,
+      "max": 4432,
+      "mean": 384.0
+    },
+    "raw_files": [
+      {
+        "path": "data\\raw\\bbc\\bbc-fulltext.zip",
+        "sha256": "a351031a62325b3d7ff13146eeb035c22feca8290913b5183d1ff3be35109495"
+      }
+    ],
+    "processed_files": [
+      {
+        "path": "data\\processed\\bbc\\splits.csv",
+        "sha256": "b3abc491124c93b2bbdc4f78435c1021ebb42ac256705692c598195552163cb8"
+      },
+      {
+        "path": "data\\processed\\bbc\\train.csv",
+        "sha256": "23760c9e1cbe4c4f53ca8878ccaf0e8c0d3475e133cfc3117eb5ee267d86fdf4"
+      },
+      {
+        "path": "data\\processed\\bbc\\val.csv",
+        "sha256": "d6f202e79a547e8da8b562394a41506925c8ffe2c3fc748924fde129bfe51ae3"
+      },
+      {
+        "path": "data\\processed\\bbc\\test.csv",
+        "sha256": "bcf8b421866c6e4b2dc3b968d94ff39026da309ac5bccdbd2cbed1db78ee1b9b"
+      }
+    ],
+    "notes": [
+      "The archive's README.TXT is documentation, not an article, and is excluded.",
+      "No article text is shared between train, validation, and test according to SHA-256 text groups.",
+      "Only the training subset is used to fit the tokenizer/vocabulary, label encoder, and neural network."
+    ]
+  }
+}

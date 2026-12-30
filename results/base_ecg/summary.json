@@ -1,0 +1,75 @@
+{
+  "best_baseline": "rbf_svm",
+  "best_baseline_display": "RBF-SVM",
+  "optimized_config": {
+    "model": "SVC",
+    "kernel": "rbf",
+    "pipeline": [
+      "StandardScaler",
+      "PCA",
+      "SVC"
+    ],
+    "pca_components": 20,
+    "input_dim": 140,
+    "effective_dim": 20,
+    "C": 10.0,
+    "gamma": 0.005,
+    "class_weight": null,
+    "cv_f1_macro": 0.6576734455733863,
+    "cv_accuracy": 0.958,
+    "selection": "maximum 5-fold OOF macro-F1 on the 500-sample training subset; test set untouched",
+    "grid_size": 480
+  },
+  "optimized_test_metrics": {
+    "accuracy": 0.9397777777777778,
+    "balanced_accuracy": 0.5530633516468174,
+    "precision_macro": 0.7266693665233688,
+    "recall_macro": 0.5530633516468174,
+    "f1_macro": 0.5987307712542712,
+    "precision_weighted": 0.9309096922613864,
+    "recall_weighted": 0.9397777777777778,
+    "f1_weighted": 0.9322181834191827,
+    "score_kind": "decision_function(softmax_for_AUC)",
+    "roc_auc_ovr_macro": 0.8802814620769462,
+    "model": "rbf_svm_pca_tuned",
+    "display": "RBF-SVM（PCA+调参）",
+    "features": 20
+  },
+  "kmeans_metrics": {
+    "method": "KMeans(k=5, all 140 standardized features)",
+    "test_accuracy_after_hungarian_mapping": 0.6242222222222222,
+    "test_balanced_accuracy_after_mapping": 0.3858885236921564,
+    "test_macro_f1_after_mapping": 0.38011105083289964,
+    "test_adjusted_rand_index": 0.48912352761469985,
+    "test_normalized_mutual_info": 0.530860714480036,
+    "test_homogeneity": 0.6633595121420374,
+    "test_completeness": 0.44248015034178517,
+    "test_v_measure": 0.5308607144800361,
+    "test_silhouette_score": 0.2319734777343179,
+    "silhouette_sample_size": 2000,
+    "train_inertia": 32902.96393359594,
+    "cluster_to_label_mapping": {
+      "0": "UB",
+      "1": "N",
+      "2": "PVC",
+      "3": "R-on-T PVC",
+      "4": "SP/EB"
+    },
+    "test_cluster_counts": {
+      "0": 1152,
+      "1": 1378,
+      "2": 180,
+      "3": 1549,
+      "4": 241
+    },
+    "test_true_counts": {
+      "N": 2627,
+      "R-on-T PVC": 1590,
+      "PVC": 86,
+      "SP/EB": 175,
+      "UB": 22
+    },
+    "mapping_fit_on": "training subset only (Hungarian matching of cluster to label)"
+  },
+  "elapsed_seconds": 72.6
+}

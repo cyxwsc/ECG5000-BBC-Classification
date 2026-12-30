@@ -1,0 +1,45 @@
+{
+  "tokenizer_regex": "[a-z]+(?:'[a-z]+)? applied to lower-cased text",
+  "vocab_size": 16358,
+  "special_tokens": {
+    "<pad>": 0,
+    "<unk>": 1
+  },
+  "min_freq": 2,
+  "max_vocab": 20000,
+  "train_unique_tokens": 25292,
+  "train_tokens_total": 600051,
+  "train_token_coverage": 0.985108,
+  "max_len": 512,
+  "vocab_fit_on": "training split only",
+  "split_token_stats": {
+    "train": {
+      "n": 1558,
+      "tokens_mean": 385.14,
+      "tokens_median": 335.0,
+      "tokens_p90": 613.1999999999998,
+      "tokens_max": 4417,
+      "truncated_fraction": 0.1887,
+      "unk_rate": 0.0149
+    },
+    "val": {
+      "n": 333,
+      "tokens_mean": 367.06,
+      "tokens_median": 312.0,
+      "tokens_p90": 618.2000000000003,
+      "tokens_max": 1347,
+      "truncated_fraction": 0.1802,
+      "unk_rate": 0.038
+    },
+    "test": {
+      "n": 334,
+      "tokens_mean": 376.25,
+      "tokens_median": 320.0,
+      "tokens_p90": 593.1999999999999,
+      "tokens_max": 2395,
+      "truncated_fraction": 0.1796,
+      "unk_rate": 0.0372
+    }
+  },
+  "padding": "post-padding with id 0; pooling masks positions whose convolution window is not fully inside the real tokens"
+}

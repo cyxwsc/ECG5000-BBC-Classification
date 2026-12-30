@@ -1,0 +1,9 @@
+class	precision	recall	f1_score	support
+N	0.9577	0.9989	0.9778	2627
+R-on-T PVC	0.9135	0.9566	0.9346	1590
+PVC	0.7333	0.2558	0.3793	86
+SP/EB	0.75	0.2743	0.4017	175
+UB	0.0	0.0	0.0	22
+macro avg	0.6709	0.4971	0.5387	4500
+weighted avg	0.925	0.9367	0.9239	4500
+accuracy			0.9367	4500

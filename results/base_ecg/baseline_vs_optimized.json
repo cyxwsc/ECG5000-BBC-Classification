@@ -1,0 +1,48 @@
+{
+  "selected_baseline": "RBF-SVM",
+  "selection_rule": "highest 5-fold OOF macro-F1 among the four predefined baseline models",
+  "comparison": [
+    {
+      "metric": "accuracy",
+      "baseline_svm": 0.9142222222222223,
+      "optimized_pca_svm": 0.9397777777777778,
+      "delta": 0.025555555555555554
+    },
+    {
+      "metric": "balanced_accuracy",
+      "baseline_svm": 0.5551527313644378,
+      "optimized_pca_svm": 0.5530633516468174,
+      "delta": -0.0020893797176203543
+    },
+    {
+      "metric": "precision_macro",
+      "baseline_svm": 0.6897107350758668,
+      "optimized_pca_svm": 0.7266693665233688,
+      "delta": 0.036958631447502
+    },
+    {
+      "metric": "recall_macro",
+      "baseline_svm": 0.5551527313644378,
+      "optimized_pca_svm": 0.5530633516468174,
+      "delta": -0.0020893797176203543
+    },
+    {
+      "metric": "f1_macro",
+      "baseline_svm": 0.5727319156774269,
+      "optimized_pca_svm": 0.5987307712542712,
+      "delta": 0.025998855576844337
+    },
+    {
+      "metric": "f1_weighted",
+      "baseline_svm": 0.913127692942113,
+      "optimized_pca_svm": 0.9322181834191827,
+      "delta": 0.019090490477069677
+    },
+    {
+      "metric": "roc_auc_ovr_macro",
+      "baseline_svm": 0.8796845745879546,
+      "optimized_pca_svm": 0.8802814620769462,
+      "delta": 0.0005968874889916709
+    }
+  ]
+}

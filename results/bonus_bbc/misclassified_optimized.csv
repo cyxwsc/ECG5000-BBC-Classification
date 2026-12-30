@@ -1,0 +1,10 @@
+﻿doc_id,true_label,predicted_label,confidence,headline
+politics/109.txt,politics,tech,0.66359365,UK firms 'embracing e-commerce'
+business/211.txt,business,tech,0.6551285,Electronics firms eye plasma deal
+tech/231.txt,tech,politics,0.5743535,Parents face video game lessons
+business/236.txt,business,tech,0.57048756,Card fraudsters 'targeting web'
+business/205.txt,business,tech,0.5355967,Orange colour clash set for court
+tech/144.txt,tech,sport,0.5170134,Football Manager scores big time
+politics/052.txt,politics,tech,0.40522522,Nuclear strike 'key terror risk'
+business/243.txt,business,politics,0.26550236,Making your office work for you
+politics/381.txt,politics,business,0.26142803,Hunt ban support is 'in decline'

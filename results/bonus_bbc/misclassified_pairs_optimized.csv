@@ -1,0 +1,7 @@
+﻿true_label,predicted_label,count
+business,tech,3
+politics,tech,2
+business,politics,1
+politics,business,1
+tech,politics,1
+tech,sport,1

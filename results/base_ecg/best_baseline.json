@@ -1,0 +1,35 @@
+{
+  "model_key": "rbf_svm",
+  "display": "RBF-SVM",
+  "rule": "highest OOF macro-F1; accuracy as tie-breaker",
+  "cv_metrics": {
+    "accuracy": 0.934,
+    "balanced_accuracy": 0.625129267328991,
+    "precision_macro": 0.6614153528453992,
+    "recall_macro": 0.625129267328991,
+    "f1_macro": 0.6356541422617183,
+    "precision_weighted": 0.938220404273063,
+    "recall_weighted": 0.934,
+    "f1_weighted": 0.9349265977276905,
+    "score_kind": "",
+    "roc_auc_ovr_macro": NaN,
+    "model": "rbf_svm",
+    "display": "RBF-SVM",
+    "features": 140
+  },
+  "test_metrics": {
+    "accuracy": 0.9142222222222223,
+    "balanced_accuracy": 0.5551527313644378,
+    "precision_macro": 0.6897107350758668,
+    "recall_macro": 0.5551527313644378,
+    "f1_macro": 0.5727319156774269,
+    "precision_weighted": 0.9182040326407653,
+    "recall_weighted": 0.9142222222222223,
+    "f1_weighted": 0.913127692942113,
+    "score_kind": "decision_function(softmax_for_AUC)",
+    "roc_auc_ovr_macro": 0.8796845745879546,
+    "model": "rbf_svm",
+    "display": "RBF-SVM",
+    "features": 140
+  }
+}

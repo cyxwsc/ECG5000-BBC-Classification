@@ -1,0 +1,35 @@
+{
+  "selection_metric": "validation macro-F1 of the 3-seed soft-voting ensemble",
+  "tie_break": "lower validation log-loss",
+  "search_seeds": [
+    42,
+    43,
+    44
+  ],
+  "test_used_for_selection": false,
+  "candidate_count": 12,
+  "selected_candidate": "C10_embedding256",
+  "selected_val_f1": 0.976389554211532,
+  "selected_val_accuracy": 0.975975975975976,
+  "selected_val_logloss": 0.20304262123548827,
+  "selected_config": {
+    "embedding_dim": 256,
+    "num_filters": 64,
+    "kernel_sizes": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "dropout": 0.5,
+    "lr": 0.0005,
+    "weight_decay": 0.001,
+    "label_smoothing": 0.05,
+    "batch_size": 32,
+    "epochs": 50,
+    "patience": 8,
+    "max_len": 512,
+    "max_vocab": 20000,
+    "min_freq": 2
+  }
+}
