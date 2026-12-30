@@ -49,7 +49,7 @@ from report_helpers import (
 
 
 REPO_URL = "https://github.com/cyxwsc/ECG5000-BBC-Classification"
-REPORT_NAME = "模式识别课程大作业报告_2024040323-程宇翔"
+REPORT_NAME = "机器学习实践课程大作业报告_2024040323-程宇翔"
 DOCX_PATH = REPORT / f"{REPORT_NAME}.docx"
 PDF_PATH = REPORT / f"{REPORT_NAME}.pdf"
 FIG = RESULTS / "base_ecg" / "figures"
@@ -113,7 +113,7 @@ def add_cover(doc: Document) -> None:
     p = doc.add_paragraph()
     p.alignment = WD_ALIGN_PARAGRAPH.CENTER
     p.paragraph_format.space_after = Pt(24)
-    add_rich(p, "模 式 识 别 课 程 大 作 业", east="黑体", size=17, color=GRAY, bold=True)
+    add_rich(p, "机 器 学 习 实 践 课 程 大 作 业", east="黑体", size=17, color=GRAY, bold=True)
 
     p = doc.add_paragraph()
     p.alignment = WD_ALIGN_PARAGRAPH.CENTER
@@ -138,7 +138,7 @@ def add_cover(doc: Document) -> None:
     for _ in range(2):
         doc.add_paragraph()
     info = [
-        ("课程名称", "模式识别"),
+        ("课程名称", "机器学习实践"),
         ("学生姓名", "程宇翔"),
         ("学    号", "2024040323"),
         ("完成日期", "2026 年 12 月 30 日"),
@@ -178,7 +178,7 @@ def add_abstract(doc: Document) -> None:
     b_val = BASE_ENS["val_metrics"]
     o_val = OPT_ENS["val_metrics"]
     abstract_1 = (
-        "本报告完成模式识别课程大作业的基础题与附加题。基础题使用 ECG5000 心电时间序列数据集，"
+        "本报告完成机器学习实践课程大作业的基础题与附加题。基础题使用 ECG5000 心电时间序列数据集，"
         "在官方 500/4500 训练—测试划分上实现逻辑回归、RBF 核支持向量机（RBF-SVM）、随机森林和 "
         "K-近邻（KNN）四类监督学习方法，并加入 KMeans 无监督聚类作为对照。针对训练集中最少类别仅有 "
         "2 条样本的严重类别不平衡，本文同时报告准确率、宏平均精确率、宏平均召回率、宏平均 F1、"
@@ -673,7 +673,7 @@ def main() -> None:
     REPORT.mkdir(parents=True, exist_ok=True)
     doc = Document()
     doc.core_properties.title = "基于多类机器学习与深度学习的 ECG5000 与 BBC 文本分类实践"
-    doc.core_properties.subject = "模式识别课程大作业完整实验报告"
+    doc.core_properties.subject = "机器学习实践课程大作业完整实验报告"
     doc.core_properties.author = "程宇翔（2024040323）"
     doc.core_properties.keywords = "ECG5000; 多类分类; PCA; RBF-SVM; TextCNN; BBC News; 深度学习"
     doc.core_properties.comments = "全部实验数字由随附代码实际运行产生；代码与数据见 GitHub 仓库。"
@@ -687,7 +687,7 @@ def main() -> None:
     section.header_distance = Cm(1.05)
     section.footer_distance = Cm(1.0)
     style_document(doc)
-    add_header_footer(section, "模式识别课程大作业  |  ECG5000 与 BBC 文本分类")
+    add_header_footer(section, "机器学习实践课程大作业  |  ECG5000 与 BBC 文本分类")
     add_cover(doc)
     add_abstract(doc)
     add_toc(doc)
