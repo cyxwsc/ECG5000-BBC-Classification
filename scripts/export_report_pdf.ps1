@@ -12,7 +12,11 @@ if ([string]::IsNullOrWhiteSpace($DocxPath)) {
     $DocxPath = (Get-ChildItem -LiteralPath $reportDir -Filter "*.docx" | Sort-Object Name | Select-Object -First 1).FullName
 }
 if ([string]::IsNullOrWhiteSpace($PdfPath)) {
-    $PdfPath = [System.IO.Path]::ChangeExtension($DocxPath, ".pdf")
+    $leaf = [System.IO.Path]::GetFileNameWithoutExtension($DocxPath)
+    if ($leaf.StartsWith("01-")) {
+        $leaf = "02-" + $leaf.Substring(3)
+    }
+    $PdfPath = Join-Path ([System.IO.Path]::GetDirectoryName($DocxPath)) ($leaf + ".pdf")
 }
 $docx = (Resolve-Path -LiteralPath $DocxPath).Path
 $pdf = [System.IO.Path]::GetFullPath($PdfPath)

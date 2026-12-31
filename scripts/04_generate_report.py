@@ -49,9 +49,9 @@ from report_helpers import (
 
 
 REPO_URL = "https://github.com/cyxwsc/ECG5000-BBC-Classification"
-REPORT_NAME = "机器学习实践课程大作业报告_2024040323-程宇翔"
-DOCX_PATH = REPORT / f"{REPORT_NAME}.docx"
-PDF_PATH = REPORT / f"{REPORT_NAME}.pdf"
+REPORT_STEM = "机器学习实践课程大作业报告-智能2402-2024040323-程宇翔"
+DOCX_PATH = REPORT / f"01-{REPORT_STEM}.docx"
+PDF_PATH = REPORT / f"02-{REPORT_STEM}.pdf"
 FIG = RESULTS / "base_ecg" / "figures"
 FIGB = RESULTS / "bonus_bbc" / "figures"
 BASE = RESULTS / "base_ecg"
@@ -129,7 +129,7 @@ def add_cover(doc: Document) -> None:
     p = doc.add_paragraph()
     p.alignment = WD_ALIGN_PARAGRAPH.CENTER
     p.paragraph_format.space_after = Pt(6)
-    add_rich(p, "——基础题与附加题完整实验报告", east="宋体", size=14, color=GRAY)
+    add_rich(p, "基础题与附加题", east="宋体", size=14, color=GRAY)
     p = doc.add_paragraph()
     p.alignment = WD_ALIGN_PARAGRAPH.CENTER
     _bottom_border(p, color="1F3A5F", sz=10)
@@ -141,7 +141,7 @@ def add_cover(doc: Document) -> None:
         ("课程名称", "机器学习实践"),
         ("学生姓名", "程宇翔"),
         ("学    号", "2024040323"),
-        ("完成日期", "2026 年 12 月 30 日"),
+        ("完成日期", "2026 年 12 月"),
     ]
     table = doc.add_table(rows=len(info), cols=2)
     table.alignment = WD_TABLE_ALIGNMENT.CENTER
@@ -665,8 +665,6 @@ def add_appendix(doc: Document) -> None:
     )
     heading(doc, "A.3  数据来源、校验与许可说明", 2)
     body(doc, "ECG5000 的原始 ARFF 文件取自 UCR 归档的公开镜像 [1,18]；由于 UCR 2018 全归档体积较大，本文使用了相同的官方 ECG5000 训练/测试文件，并在 data/processed/data_audit.json 中记录源文件与派生文件的 SHA-256。原始训练/测试规模为 500/4,500、每条 140 个特征，与 UCR 归档说明一致。BBC 原始全文归档由 UCD MLG 提供 [11,18]，归档内 README.TXT 注明 2,225 篇文档、五个类别以及仅限非商业研究的版权条款；本文保留该 README，不删除或改写原始文本。两套数据均只用于课程教学/研究，报告与仓库不主张对原始数据拥有新的版权。")
-    heading(doc, "A.4  交付物校验", 2)
-    body(doc, "仓库 tests 目录提供了自动校验脚本，检查数据形状与标签、OOF/测试预测行数、关键指标阈值、模型文件可加载性与报告文件存在性；此外，results 目录中的每张图均有对应的 CSV 数值表，正文中的关键数字由 04_generate_report.py 直接读取这些 CSV/JSON 生成，避免手工抄写造成的不一致。")
 
 
 def main() -> None:
